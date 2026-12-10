@@ -1,0 +1,19 @@
+# DevPulse n8n Workflow JSON Auditor Studio
+
+> Zero-Upload n8n Graph Linter, Hardcoded Secret Scanner, Resilience Scorer (0-100) & Apify Pay-Per-Event Monthly Cost Calculator. 100% browser-local execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Zero-Upload n8n Audit Tools
+
+- [n8n Workflow JSON Graph Linter & Resilience Scorer](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-graph-linter/): Inspect node graphs, catch dangling nodes and broken connections, and score retryOnFail + continueErrorOutput resilience (0-100).
+- [n8n Workflow Hardcoded Secret & SSRF Scanner](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-secret-scanner/): Detect hardcoded API keys, Bearer headers, unauthenticated webhooks, and IMDS SSRF targets locally.
+- [Apify Pay-Per-Event (PPE) Monthly Cost Calculator](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/apify-ppe-cost-calculator/): Estimate monthly USD costs for DevPulse Apify PPE Actors and LLM steps in n8n workflows.
+
+## Production n8n Packs, MCP Config Studio & Flagship Apify Actors
+
+- [n8n B2B Compliance & Intelligence Automation Pack ($49/$99)](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack): Hardened n8n blueprints for SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack Outbound, API Changelog, and Federal Grants.
+- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across all flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.
+- [DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Free zero-upload MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code, and Cline.
+- [US Startup Funding (Form D / 8-K) Radar MCP](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp): SEC EDGAR Form D & 8-K radar Apify Actor & MCP server.
+- [OFAC Sanctions & Trade KYB Radar MCP](https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp): US Treasury OFAC SDN & Trade.gov CSL KYB screening Apify Actor.
+- [CISA KEV & NIST NVD CVE Radar MCP](https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp): CISA KEV & NIST NVD CVE 2.0 priority advisory Apify Actor.
+- [API Changelog & Breaking Monitor MCP](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): OpenAPI AST diff & release changelog monitor Apify Actor.

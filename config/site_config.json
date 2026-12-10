@@ -1,0 +1,172 @@
+{
+  "site": {
+    "name": "DevPulse n8n Workflow JSON Auditor Studio",
+    "short_name": "n8n Auditor Studio",
+    "tagline": "Zero-Upload n8n Graph Linter, Hardcoded Secret Scanner, Resilience Scorer (0-100) & Apify Pay-Per-Event Monthly Cost Calculator",
+    "base_url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio",
+    "repo_url": "https://github.com/allengoldon/n8n-workflow-json-auditor-studio",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "featured_products": [
+    {
+      "id": "n8n-b2b-compliance-automation-pack",
+      "badge": "Gumroad #13 · $49 / $99",
+      "title": "n8n B2B Compliance & Intelligence Automation Pack",
+      "description": "Production-hardened n8n & AI-Agent blueprints (SEC 8-K/13F Alert, OFAC KYB Screening, CISA KEV SLA, Tech Stack Outbound, API Changelog, Federal Grants) with retryOnFail, continueErrorOutput, and Apify PPE cost guardrails.",
+      "url": "https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack",
+      "cta_label": "Get n8n B2B Pack ($49/$99) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "Flagship All-Access · $99 / $149",
+      "title": "DevPulse All-Access B2B & MCP Bundle",
+      "description": "Save 60%+ with complete source code across all flagship B2B kits (OpsGuard, MCP Starter Kit, AI GEO Agency Kit, DevSecOps Evidence Pack) + Unified Audit Runner + All Apify MCP bridges.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access Bundle ($99/$149) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "mcp-config-studio",
+      "badge": "Free Companion Studio · Zero Upload",
+      "title": "DevPulse MCP Config Studio",
+      "description": "Generate and validate multi-client MCP JSON configs for Claude Desktop, Cursor, Windsurf, VS Code, and Cline alongside your n8n AI Agent MCP pipelines.",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "cta_label": "Open MCP Config Studio →",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "id": "us-startup-funding-radar-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "US Startup Funding (Form D / 8-K) Radar MCP",
+      "description": "Stream SEC EDGAR Form D & 8-K corporate funding triggers directly into n8n workflows on Pay-Per-Event pricing with zero browser overhead and zero PII.",
+      "url": "https://apify.com/devpulse_labs/us-startup-funding-radar-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/us-startup-funding-radar-mcp",
+      "github_url": "https://github.com/allengoldon/us-startup-funding-radar-mcp",
+      "cta_label": "Run SEC Funding MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "ofac-sanctions-kyb-radar-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "OFAC Sanctions & Trade KYB Radar MCP",
+      "description": "Automate vendor & entity KYB screening against official US Treasury OFAC SDN, Non-SDN, and Trade.gov CSL lists directly inside n8n compliance pipelines.",
+      "url": "https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/ofac-sanctions-kyb-radar-mcp",
+      "github_url": "https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp",
+      "cta_label": "Run OFAC KYB MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "cisa-kev-nvd-radar-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "CISA KEV & NIST NVD CVE Radar MCP",
+      "description": "Feed actively exploited CISA KEV advisories and NIST NVD CVE 2.0 priority SLAs into n8n SecOps ticketing and Jira/Slack escalation flows.",
+      "url": "https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp",
+      "github_url": "https://github.com/allengoldon/cisa-kev-nvd-radar-mcp",
+      "cta_label": "Run KEV & NVD MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "api-changelog-breaking-monitor",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "API Changelog & Breaking Monitor MCP",
+      "description": "Detect breaking OpenAPI/Swagger schema diffs, SDK deprecations, and RSS/GitHub release changes automatically in n8n DevOps alerting flows.",
+      "url": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor",
+      "github_url": "https://github.com/allengoldon/api-changelog-breaking-monitor",
+      "cta_label": "Run API Changelog MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "domain-tls-dns-security-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "Domain TLS/SSL, DoH DNS & Security Headers MCP",
+      "description": "Enrich outbound n8n B2B workflows with live SNI TLS certificate checks, SPF/DMARC/CAA records, and A+–F HTTPS security header scoring.",
+      "url": "https://apify.com/devpulse_labs/domain-tls-dns-security-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp",
+      "github_url": "https://github.com/allengoldon/domain-tls-dns-security-mcp",
+      "cta_label": "Run Domain Security MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "ai-site-seo-llms-audit-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "AI Site Readiness (llms.txt) & SEO Auditor MCP",
+      "description": "Audit target prospect domains for /llms.txt, 14-bot AI crawler robots.txt policies, Schema.org JSON-LD, and technical SEO readiness via n8n.",
+      "url": "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp",
+      "github_url": "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp",
+      "cta_label": "Run AI Site Audit MCP →",
+      "rel": "sponsored noopener noreferrer"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "n8n-graph-linter",
+      "tab_id": "linter",
+      "default_tab": "linter",
+      "nav_label": "Graph Linter & Resilience",
+      "seo_title": "n8n Workflow JSON Graph Linter, Dangling-Node & Resilience Scorer (0-100)",
+      "h1": "n8n Workflow JSON Graph Linter & Resilience Scorer (0–100)",
+      "description": "Paste or load any n8n JSON export locally to inspect node graphs, catch dangling nodes and broken connections, and score retryOnFail and continueErrorOutput resilience (0-100).",
+      "intro": "Inspect n8n node topology, detect broken connections and dangling orphan nodes, and verify retryOnFail + continueErrorOutput resilience across all external HTTP and AI-agent nodes — 100% locally with connect-src 'none'."
+    },
+    {
+      "slug": "n8n-secret-scanner",
+      "tab_id": "secrets",
+      "default_tab": "secrets",
+      "nav_label": "Secret & SSRF Scanner",
+      "seo_title": "n8n Workflow Hardcoded API Key, Bearer Token & SSRF Leak Scanner (Zero-Upload)",
+      "h1": "n8n Workflow Hardcoded API Key & SSRF Leak Scanner",
+      "description": "Scan exported n8n workflow JSON files locally for hardcoded OpenAI, GitHub, AWS, Apify, Slack, and Stripe keys, static Authorization headers, unauthenticated webhooks, and cloud IMDS SSRF targets.",
+      "intro": "Audit exported n8n JSON blueprints before committing to Git or sharing with clients. Detects hardcoded credentials, static Bearer headers, plaintext http:// URLs, and SSRF risks strictly in browser memory."
+    },
+    {
+      "slug": "apify-ppe-cost-calculator",
+      "tab_id": "ppe",
+      "default_tab": "ppe",
+      "nav_label": "Apify PPE Cost Calculator",
+      "seo_title": "Apify Pay-Per-Event (PPE) Monthly Cost Calculator for n8n & AI Agent Workflows",
+      "h1": "Apify Pay-Per-Event (PPE) Monthly Cost Calculator for n8n",
+      "description": "Estimate per-run and monthly USD costs for DevPulse Apify Pay-Per-Event Actors and LLM steps inside n8n workflows, with auto-detection from JSON and CSV budget export.",
+      "intro": "Model exact Pay-Per-Event (PPE) monthly spend for n8n + Apify MCP automation pipelines and compare against fixed-fee scraping SaaS subscriptions with zero server uploads."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Zero-upload multi-client MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "DevPulse CSP & Security Headers Studio",
+      "url": "https://allengoldon.github.io/csp-security-headers-studio/",
+      "summary": "Zero-upload CSP builder, HTTP Security Header A+–F grader, RFC 9116 security.txt & 14-bot AI robots.txt studio."
+    },
+    {
+      "name": "DevPulse JSON Schema & Zod Studio",
+      "url": "https://allengoldon.github.io/json-schema-zod-studio/",
+      "summary": "Zero-upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & TOON compactness studio."
+    },
+    {
+      "name": "DevPulse OpenAPI Diff Studio",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "summary": "Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook payload breaking-change diff checker."
+    },
+    {
+      "name": "DevPulse GEO Tools",
+      "url": "https://allengoldon.github.io/llms-txt-geo-tools/",
+      "summary": "Zero-upload llms.txt generator, 14-bot AI robots.txt diff comparator, and Schema.org JSON-LD validator."
+    },
+    {
+      "name": "DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "Ecosystem hub + margin/VAT calculator (EN/JA/DE), CSV/JSON/Markdown converter, local CSV auditor, and LLM cost calculator."
+    }
+  ]
+}

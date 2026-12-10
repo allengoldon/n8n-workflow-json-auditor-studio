@@ -1,0 +1,17 @@
+{
+  "name": "DevPulse n8n Workflow JSON Auditor Studio",
+  "short_name": "n8n Auditor Studio",
+  "description": "Zero-Upload n8n Graph Linter, Hardcoded Secret Scanner, Resilience Scorer (0-100) & Apify Pay-Per-Event Monthly Cost Calculator",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
