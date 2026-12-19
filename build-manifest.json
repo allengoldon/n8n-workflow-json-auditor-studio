@@ -1,27 +1,27 @@
 {
   "name": "DevPulse n8n Workflow JSON Auditor Studio",
   "base_url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio",
-  "built_at": "2026-12-10T00:43:47.089035+00:00",
+  "built_at": "2026-12-19T02:34:01.151457+00:00",
   "page_count": 8,
   "file_count": 18,
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "404.html": "cc2d463a42bfed8c0417a3864cee14838aa8aa56aa52f202d5fc1b521c529f1b",
+    "404.html": "c56f23a79fd46f87ce0d8c2b9667095a095a2fd2320bd394807577f7d189d290",
     "_headers": "1741f48cb98ce9632157839de1f3fa155465c980bf28323c06739db4b3685da9",
-    "about/index.html": "1af79fc4c2b30f6cf4254112294c43d3b24461840b3e563a1315b3e00e695456",
+    "about/index.html": "f2e541adb3c6323ba1db483ba58291fc3f23860c12a7c14eca0b3cdd75aa3ff8",
     "assets/app.js": "35dda813774d019401b2446e69ca6ea7d1216b8861dcc4d8a6f52ce870ef9984",
     "assets/icon.svg": "da7f0cb7dece05ede9627024393cc59b427578fb5af115951048f982ac8322eb",
     "assets/n8n-engine.js": "effa377e54453142826738ad438046f56a990c7e1b167ac55fcaee5ff4347d8f",
-    "assets/styles.css": "0f6bf6b6be18d912c7592b2492775a231ebd970588cbeb4c9a8eb122169faa94",
-    "contact/index.html": "8f0a73bb5840a7ac5b6294df5c366f431c1df63574da066dd5d64a27a7025f29",
-    "index.html": "714a784eab7c358d2a762c3d84345658e2a7edf53a976ca84a42b801f62d9786",
+    "assets/styles.css": "627f4da064a24b49b7df71e8e9e33b8e04523c5d1e7784996553668543a41896",
+    "contact/index.html": "93cfd37eb07c3e17e307b8616c3cd3c8a58851b28f4bc7e1fa0cce5c23c3c5a8",
+    "index.html": "0157625892643ea9a97fd9ef9214f985ea249dd09bb0e20f2fa7aa35fc4278bd",
     "llms.txt": "323bbbecb9d4da398e503cf929470d85b0ec6decf2aa19cb179c35920bbf2b95",
     "manifest.webmanifest": "aa15d5f925a3d4b39cad6f3470f4ee5a95d8e017369364ecc7c5eb7fe836951e",
-    "privacy/index.html": "9b7339547d7348445f0b97d5bba0511fcca4b6016e397d8ca3795bc712ea723f",
+    "privacy/index.html": "210dc4c98ea91767096908add5f1dfaf2de44ed30cd5e2d306fb3a9b44d4b0f3",
     "robots.txt": "89fbf8f04a2b629f4e832081aef5556b863683a28fa7a00782f02b0c15a981dd",
     "sitemap.xml": "aee76ccbd09daa4913b785937e67932fcc84d43d328248ce9a1486a57e1640a4",
-    "tools/apify-ppe-cost-calculator/index.html": "d9337331b1c44eac4a7422946e63e9d6198346dce339dc0cfd0ce882641b2ba0",
-    "tools/n8n-graph-linter/index.html": "f25c351717d7f5c01941da39083164232e817f09b9027b3aee900e66feb71805",
-    "tools/n8n-secret-scanner/index.html": "670d2b4ff35a2edf7c4e3ddb9f86b776a5ce0331e9dedee7e08cc54e4d1830d8"
+    "tools/apify-ppe-cost-calculator/index.html": "49ee5ef77bdcc21f5dfbbd08fd676b3381b6e9255b33ad162c998ca0838c2d37",
+    "tools/n8n-graph-linter/index.html": "67da997cdc3f3c24d2fd42a03537188906b10859ed4bd40aae7395faacca9a4a",
+    "tools/n8n-secret-scanner/index.html": "421ecff9308eae8d49e3465382bab17fd407d76e512a7c04683ab5705930e78f"
   }
 }
