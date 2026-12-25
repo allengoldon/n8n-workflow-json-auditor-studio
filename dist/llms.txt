@@ -8,10 +8,20 @@
 - [n8n Workflow Hardcoded Secret & SSRF Scanner](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-secret-scanner/): Detect hardcoded API keys, Bearer headers, unauthenticated webhooks, and IMDS SSRF targets locally.
 - [Apify Pay-Per-Event (PPE) Monthly Cost Calculator](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/apify-ppe-cost-calculator/): Estimate monthly USD costs for DevPulse Apify PPE Actors and LLM steps in n8n workflows.
 
-## Production n8n Packs, MCP Config Studio & Flagship Apify Actors
+## Interactive Sandboxes, Playbooks & White-Label Previews
 
-- [n8n B2B Compliance & Intelligence Automation Pack ($49/$99)](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack): Hardened n8n blueprints for SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack Outbound, API Changelog, and Federal Grants.
-- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across all flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.
+- [Live White-Label US Regulatory SEC/Federal Register/OFAC Dossier Preview](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html): Interactive Print-to-PDF compliance brief.
+- [Live White-Label DevSecOps Compliance Dossier Preview](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html): Interactive Print-to-PDF SOC 2 & KEV report.
+- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.
+- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.
+- [MCP Server SSRF & DNS Pinning Production Guide](https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html): SSRF defense architecture for AI agents and automation nodes.
+- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, FinOps, GEO, MCP, and E-Invoice engineering playbooks.
+
+## Production n8n Packs, MCP Config Studio & 23 Live Apify Actors
+
+- [n8n B2B Compliance & Intelligence Automation Pack ($49 Solo / $99 Team)](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack): Hardened n8n blueprints for SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack Outbound, API Changelog, and Federal Grants.
+- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): 8 production n8n & Make operational guardrail workflows.
+- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.
 - [DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Free zero-upload MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code, and Cline.
 - [US Startup Funding (Form D / 8-K) Radar MCP](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp): SEC EDGAR Form D & 8-K radar Apify Actor & MCP server.
 - [OFAC Sanctions & Trade KYB Radar MCP](https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp): US Treasury OFAC SDN & Trade.gov CSL KYB screening Apify Actor.

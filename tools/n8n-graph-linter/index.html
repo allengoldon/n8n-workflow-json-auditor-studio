@@ -12,6 +12,7 @@
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "n8n Workflow JSON Graph Linter, Dangling-Node & Resilience Scorer (0-100)", "url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-graph-linter/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "description": "Paste or load any n8n JSON export locally to inspect node graphs, catch dangling nodes and broken connections, and score retryOnFail and continueErrorOutput resilience (0-100).", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Graph Linter & Resilience upload my exported n8n workflow JSON?", "acceptedAnswer": {"@type": "Answer", "text": "Never. Browser-enforced connect-src 'none' prevents all outbound network transfers while linting nodes, scanning secrets, and calculating Pay-Per-Event spend locally."}}, {"@type": "Question", "name": "Where can I download pre-hardened B2B compliance n8n workflow templates?", "acceptedAnswer": {"@type": "Answer", "text": "The n8n B2B Compliance & Intelligence Automation Pack ($49 Solo / $99 Team) ships 6 hardened blueprints (SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack, API Changelog, Grants)."}}]}</script>
 </head>
 <body data-tool-page="linter">
   <header class="topbar">
@@ -259,6 +260,36 @@
       </div>
     </div>
   </section>
+  <aside class="dp-compare-strip" aria-label="Free n8n Browser Auditor vs Production n8n Compliance Packs">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser Auditor vs. Production-Hardened n8n Compliance Blueprints</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Audit one n8n workflow JSON locally for dangling nodes, missing <code>retryOnFail</code> / <code>continueErrorOutput</code> branches, hardcoded keys, and Apify PPE cost (<code>connect-src 'none'</code>).</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>n8n B2B Compliance Pack ($49 Solo / $99 Team) &amp; OpsGuard ($29/$49/$79)</h3>
+        <p>6 import-ready B2B compliance workflows (SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack, API Changelog, Grants) pre-wired with retry backoffs, dead-letter routing, and PPE budget caps.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable Compliance Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack" target="_blank" rel="sponsored noopener noreferrer">n8n B2B Compliance Pack ($49 / $99)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Pack ($29 / $49 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; Engineering Playbooks:</strong>
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">Local CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF &amp; DNS Pinning Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV &amp; SOC 2 Playbook</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>
   <section aria-label="Production n8n Automation Packs, Apify Actors and MCP Tools">
     <h2 class="section-heading">Ship Production-Hardened n8n Pipelines &amp; Zero-Browser Apify MCPs</h2>
     <div class="grid-3">
@@ -412,7 +443,10 @@
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live DevSecOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack" target="_blank" rel="noopener noreferrer">n8n B2B Compliance Pack ($49 / $99)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF Production Guide</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>

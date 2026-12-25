@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-graph-linter/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-secret-scanner/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/apify-ppe-cost-calculator/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/about/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/privacy/</loc></url>
-  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/contact/</loc></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-graph-linter/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/n8n-secret-scanner/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/tools/apify-ppe-cost-calculator/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/about/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/privacy/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://allengoldon.github.io/n8n-workflow-json-auditor-studio/contact/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

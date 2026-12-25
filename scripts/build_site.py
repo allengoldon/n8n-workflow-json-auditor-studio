@@ -282,6 +282,39 @@ def render_workbench_html(default_tab: str = "linter") -> str:
   </section>"""
 
 
+def render_result_compare_strip() -> str:
+    return """  <aside class="dp-compare-strip" aria-label="Free n8n Browser Auditor vs Production n8n Compliance Packs">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser Auditor vs. Production-Hardened n8n Compliance Blueprints</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Audit one n8n workflow JSON locally for dangling nodes, missing <code>retryOnFail</code> / <code>continueErrorOutput</code> branches, hardcoded keys, and Apify PPE cost (<code>connect-src 'none'</code>).</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>n8n B2B Compliance Pack ($49 Solo / $99 Team) &amp; OpsGuard ($29/$49/$79)</h3>
+        <p>6 import-ready B2B compliance workflows (SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack, API Changelog, Grants) pre-wired with retry backoffs, dead-letter routing, and PPE budget caps.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable Compliance Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack" target="_blank" rel="sponsored noopener noreferrer">n8n B2B Compliance Pack ($49 / $99)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/opsguard-automation-pack" target="_blank" rel="sponsored noopener noreferrer">OpsGuard Pack ($29 / $49 / $79)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; Engineering Playbooks:</strong>
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">Local CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF &amp; DNS Pinning Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV &amp; SOC 2 Playbook</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>"""
+
+
 def render_ctas_section(products: list[dict[str, Any]]) -> str:
     cards: list[str] = []
     for item in products:
@@ -454,7 +487,10 @@ def render_shell(
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live DevSecOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack" target="_blank" rel="noopener noreferrer">n8n B2B Compliance Pack ($49 / $99)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF Production Guide</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -496,6 +532,7 @@ def build_home_body(cfg: dict[str, Any]) -> str:
     </div>
   </section>""",
             render_workbench_html("linter"),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_resilience_rubric(),
             render_sister_sites_section(cfg["sister_sites"]),
@@ -511,6 +548,7 @@ def build_tool_page_body(cfg: dict[str, Any], tool: dict[str, Any]) -> str:
     <p>{html.escape(tool['intro'])}</p>
   </section>""",
             render_workbench_html(tool["default_tab"]),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_resilience_rubric(),
         ]
@@ -643,7 +681,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     home_ld = [
         {
             "@context": "https://schema.org",
-            "@type": "WebApplication",
+            "@type": "SoftwareApplication",
             "name": site["name"],
             "url": home_canonical,
             "applicationCategory": "DeveloperApplication",
@@ -651,7 +689,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
             "description": site["tagline"],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@type": "Organization", "name": site["author"]},
-        }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Does pasting an n8n workflow JSON leak API keys or webhook URLs to a remote server?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Strict Content-Security-Policy default-src 'none'; connect-src 'none' ensures every graph lint, hardcoded secret scan, and Apify PPE cost calculation runs 100% locally in browser memory.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "What resilience patterns does the 0–100 n8n scorer check?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It checks graph integrity (triggers, broken connections, dangling nodes), retryOnFail/maxTries/timeout settings, continueErrorOutput error branches, and hardcoded secrets or IMDS SSRF targets.",
+                    },
+                },
+            ],
+        },
     ]
     write_text(
         dist / "index.html",
@@ -681,7 +741,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
                 "operatingSystem": "Any",
                 "description": tool["description"],
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"Does {tool['nav_label']} upload my exported n8n workflow JSON?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Never. Browser-enforced connect-src 'none' prevents all outbound network transfers while linting nodes, scanning secrets, and calculating Pay-Per-Event spend locally.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Where can I download pre-hardened B2B compliance n8n workflow templates?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "The n8n B2B Compliance & Intelligence Automation Pack ($49 Solo / $99 Team) ships 6 hardened blueprints (SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack, API Changelog, Grants).",
+                        },
+                    },
+                ],
+            },
         ]
         write_text(
             dist / "tools" / tool["slug"] / "index.html",
@@ -750,7 +832,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         ),
     )
 
-    sitemap_entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in sitemap_urls)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_entries = "\n".join(
+        f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>" for u in sitemap_urls
+    )
     write_text(
         dist / "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -767,6 +852,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         "User-agent: ChatGPT-User\nAllow: /\n\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
         "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
         f"Sitemap: {base_url}/sitemap.xml\n"
     )
     write_text(dist / "robots.txt", robots_content)
@@ -778,9 +867,17 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         f"- [n8n Workflow JSON Graph Linter & Resilience Scorer]({base_url}/tools/n8n-graph-linter/): Inspect node graphs, catch dangling nodes and broken connections, and score retryOnFail + continueErrorOutput resilience (0-100).\n"
         f"- [n8n Workflow Hardcoded Secret & SSRF Scanner]({base_url}/tools/n8n-secret-scanner/): Detect hardcoded API keys, Bearer headers, unauthenticated webhooks, and IMDS SSRF targets locally.\n"
         f"- [Apify Pay-Per-Event (PPE) Monthly Cost Calculator]({base_url}/tools/apify-ppe-cost-calculator/): Estimate monthly USD costs for DevPulse Apify PPE Actors and LLM steps in n8n workflows.\n\n"
-        "## Production n8n Packs, MCP Config Studio & Flagship Apify Actors\n\n"
-        "- [n8n B2B Compliance & Intelligence Automation Pack ($49/$99)](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack): Hardened n8n blueprints for SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack Outbound, API Changelog, and Federal Grants.\n"
-        "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across all flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.\n"
+        "## Interactive Sandboxes, Playbooks & White-Label Previews\n\n"
+        "- [Live White-Label US Regulatory SEC/Federal Register/OFAC Dossier Preview](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html): Interactive Print-to-PDF compliance brief.\n"
+        "- [Live White-Label DevSecOps Compliance Dossier Preview](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html): Interactive Print-to-PDF SOC 2 & KEV report.\n"
+        "- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.\n"
+        "- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.\n"
+        "- [MCP Server SSRF & DNS Pinning Production Guide](https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html): SSRF defense architecture for AI agents and automation nodes.\n"
+        "- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, FinOps, GEO, MCP, and E-Invoice engineering playbooks.\n\n"
+        "## Production n8n Packs, MCP Config Studio & 23 Live Apify Actors\n\n"
+        "- [n8n B2B Compliance & Intelligence Automation Pack ($49 Solo / $99 Team)](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack): Hardened n8n blueprints for SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack Outbound, API Changelog, and Federal Grants.\n"
+        "- [OpsGuard Automation Pack ($29/$49/$79)](https://havsoul.gumroad.com/l/opsguard-automation-pack): 8 production n8n & Make operational guardrail workflows.\n"
+        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code across flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.\n"
         "- [DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Free zero-upload MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code, and Cline.\n"
         "- [US Startup Funding (Form D / 8-K) Radar MCP](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp): SEC EDGAR Form D & 8-K radar Apify Actor & MCP server.\n"
         "- [OFAC Sanctions & Trade KYB Radar MCP](https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp): US Treasury OFAC SDN & Trade.gov CSL KYB screening Apify Actor.\n"
